@@ -1,0 +1,1 @@
+Welcome to the vistatv_random_stats_server wiki!
