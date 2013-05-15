@@ -6,7 +6,7 @@ This Stats Server does four things:
 * gets historical data - 'historical'
 * communicates with and responds to the live dashboard code via tcp, streaming data to it on demand
 
-'discovery' comes from lib/discovery.rb and is a hard-coded list of identifiers
+'discovery' comes from ``lib/discovery.rb`` and is a hard-coded list of identifiers
 
 'overview' and 'historical' are random / hard-coded in this implementation, and are visible as part of the stats web server (``lib/web_server.rb``) - e.g.
 
