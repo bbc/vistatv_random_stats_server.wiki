@@ -16,7 +16,7 @@ This Stats Server does four things:
 
 ``http://localhost:8083/bbc_radio_one/historical.json``
 
-and which then get passed to the vistatv_live_dashboard web server.
+and which then get passed to the [VistaTV Live Dashboard](https://github.com/bbcrd/vistatv_live_dashboard) web server.
 
 The TCP code is a separate server (``lib/stats_server.rb``) which responds to the protocol described [here](https://github.com/bbcrd/vistatv_live_dashboard/wiki/VistaTV-APIs-and-Protocols#stats-protocol) using ``lib/stats_connection.rb``.
 
@@ -31,7 +31,7 @@ On receiving an overview query, the Stats Server repeats the query at a timed in
     bower install
     foreman start
 
-(this runs the stats web server and the stats tcp server)
+(this runs the stats web server and the stats TCP server)
 
 and separately
 
@@ -43,7 +43,7 @@ and separately
 
 (this runs a web server, which is the one you'll actually point your browser at)
 
-The stats_server and web_server need to be on the ports specified in ``config/config.yml`` in vistatv_live_dashboard (these are specified in the equivalent file in vistatv_random_stats_server)
+The stats_server and web_server need to be on the ports specified in ``config/config.yml`` in[VistaTV Live Dashboard](https://github.com/bbcrd/vistatv_live_dashboard) (these are specified in the equivalent file in vistatv_random_stats_server)
 
 The vistatv_live_dashboard ``config/config.yml`` must have (some of) the same channels in it as ``vistatv_random_stats_server/lib/discovery.rb``
 
