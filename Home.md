@@ -43,7 +43,7 @@ and separately
 
 (this runs a web server, which is the one you'll actually point your browser at)
 
-The stats_server and web_server need to be on the ports specified in ``config/config.yml`` in[VistaTV Live Dashboard](https://github.com/bbcrd/vistatv_live_dashboard) (these are specified in the equivalent file in vistatv_random_stats_server)
+The stats_server and web_server need to be on the ports specified in ``config/config.yml`` in [VistaTV Live Dashboard](https://github.com/bbcrd/vistatv_live_dashboard) (these are specified in the equivalent file in vistatv_random_stats_server)
 
 The vistatv_live_dashboard ``config/config.yml`` must have (some of) the same channels in it as ``vistatv_random_stats_server/lib/discovery.rb``
 
