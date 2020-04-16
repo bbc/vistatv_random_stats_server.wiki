@@ -1,4 +1,4 @@
-This is companion code to the [VistaTV Live Dashboard](https://github.com/bbcrd/vistatv_live_dashboard) which demonstrates its functionality using random data.
+````This is companion code to the [VistaTV Live Dashboard](https://github.com/bbcrd/vistatv_live_dashboard) which demonstrates its functionality using random data.
 
 This Stats Server does four things:
 * gets the initial list of channels - 'discovery'
